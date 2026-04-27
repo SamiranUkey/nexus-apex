@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Nexus Apex Specific
+nexus-apex/.env
+nexus-apex/config.json
+nexus-apex/core/state.json
+nexus-apex/wisdom/wisdom_database.json
+nexus-apex/logs/*
+!nexus-apex/logs/.gitkeep
